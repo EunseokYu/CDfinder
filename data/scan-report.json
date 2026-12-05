@@ -1,5 +1,5 @@
 {
- "at": 1796499029952,
+ "at": 1796500839839,
  "hourly": false,
  "sources": {
   "joongna": {
@@ -9,7 +9,7 @@
    "searched": 13,
    "failed": 0,
    "candidates": 13,
-   "verified": 6,
+   "verified": 4,
    "verifyFailed": 0,
    "errors": []
   },
@@ -32,8 +32,8 @@
    "searched": 0,
    "failed": 0,
    "candidates": 0,
-   "verified": 9,
-   "verifyFailed": 15,
+   "verified": 22,
+   "verifyFailed": 0,
    "errors": [],
    "reason": "1시간 회차에만 조회"
   },
@@ -110,19 +110,24 @@
    "reason": "1시간 회차에만 조회"
   }
  },
- "requests": 43,
+ "requests": 39,
  "requestHosts": [
   "web.joongna.com",
   "www.aladin.co.kr"
  ],
  "verified": {
   "aladin:used:406685386": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:342373453": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "status": "판매중",
+   "price": 13000,
+   "shipping": 3700,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406685386",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 80,000원 미만 택배 3,700원",
+    "상태 중"
+   ]
   },
   "joongna:225806254": {
    "ok": true,
@@ -137,92 +142,16 @@
    ]
   },
   "aladin:used:385941713": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:378751276": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "joongna:233981060": {
    "ok": true,
    "status": "판매중",
-   "price": 29000,
-   "shipping": 2500,
+   "price": 25000,
+   "shipping": 3500,
    "isCD": true,
    "evidence": [
-    "상품 페이지 JSON-LD availability=InStock, productStatus=0",
-    "배송 옵션 4000원/2500원 중 최저 적용",
-    "카테고리 노트북/PC"
-   ]
-  },
-  "joongna:199920503": {
-   "ok": true,
-   "status": "판매중",
-   "price": 30000,
-   "shipping": null,
-   "isCD": false,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=InStock, productStatus=0",
-    "배송비 표기 없음",
-    "카테고리 노트북/PC"
-   ]
-  },
-  "aladin:used:394435385": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:361040465": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:349414397": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:335124586": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:364236686": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:403019062": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:360765353": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:285050980": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:284239145": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:400539467": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:391577331": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
-  },
-  "aladin:used:334356301": {
-   "ok": true,
-   "status": "판매중",
-   "price": 300000,
-   "shipping": 0,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=334356301",
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=385941713",
     "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 200,000원 미만 택배 4,000원",
-    "상태 최상"
+    "판매자 배송료: 60,000원 미만 택배 3,500원",
+    "상태 상"
    ]
   },
   "aladin:used:397881336": {
@@ -363,6 +292,170 @@
     "판매가 29600원",
     "배송료: 배송료 무료",
     "알라딘 직접 판매",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:363529621": {
+   "ok": true,
+   "status": "판매중",
+   "price": 27200,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 27200원",
+    "배송료: 50,000원 미만 택배 3,000원",
+    "판매 업체 imusic",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:352228501": {
+   "ok": true,
+   "status": "판매중",
+   "price": 27500,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 27500원",
+    "배송료: 50,000원 미만 택배 3,000원",
+    "판매 업체 imusic",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:711925": {
+   "ok": true,
+   "status": "판매중",
+   "price": 16400,
+   "shipping": null,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 16400원",
+    "배송료: 2만원 미만 — 배송료 금액이 페이지에 없어 총액 미확인",
+    "알라딘 직접 판매",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:299529222": {
+   "ok": true,
+   "status": "판매중",
+   "price": 23500,
+   "shipping": 0,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 23500원",
+    "배송료: 배송료 무료",
+    "알라딘 직접 판매",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:303764908": {
+   "ok": true,
+   "status": "판매중",
+   "price": 27500,
+   "shipping": 0,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 27500원",
+    "배송료: 배송료 무료",
+    "알라딘 직접 판매",
+    "Disc 1장"
+   ]
+  },
+  "aladin:used:388653535": {
+   "ok": true,
+   "status": "판매중",
+   "price": 26000,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388653535",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:used:339123048": {
+   "ok": true,
+   "status": "판매중",
+   "price": 32000,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=339123048",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 90,000원 미만 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:used:380475146": {
+   "ok": true,
+   "status": "판매중",
+   "price": 37500,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=380475146",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 68,000원 미만 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:used:388210906": {
+   "ok": true,
+   "status": "판매중",
+   "price": 32000,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388210906",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:new:386321408": {
+   "ok": true,
+   "status": "판매중",
+   "price": 33400,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 33400원",
+    "배송료: 50,000원 미만 택배 3,000원",
+    "판매 업체 imusic",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:321432722": {
+   "ok": true,
+   "status": "판매중",
+   "price": 34500,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 34500원",
+    "배송료: 50,000원 미만 택배 3,000원",
+    "판매 업체 imusic",
+    "Disc 1장"
+   ]
+  },
+  "aladin:new:340529913": {
+   "ok": true,
+   "status": "판매중",
+   "price": 34500,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 34500원",
+    "배송료: 50,000원 미만 택배 3,000원",
+    "판매 업체 imusic",
     "Disc 1장"
    ]
   }
