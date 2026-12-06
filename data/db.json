@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "meta": {
-  "lastScan": 1796583637478,
+  "lastScan": 1796584474467,
   "sources": {
    "bunjang": {
     "label": "번개장터",
@@ -12,18 +12,18 @@
     "candidates": 0,
     "verified": 0,
     "verifyFailed": 0,
-    "at": 1796583637478
+    "at": 1796584474467
    },
    "aladin": {
     "label": "알라딘",
-    "state": "ok",
+    "state": "partial",
     "reason": null,
-    "searched": 13,
-    "failed": 0,
-    "candidates": 127,
-    "verified": 43,
+    "searched": 4,
+    "failed": 9,
+    "candidates": 31,
+    "verified": 27,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "joongna": {
     "label": "중고나라",
@@ -34,7 +34,7 @@
     "candidates": 13,
     "verified": 4,
     "verifyFailed": 0,
-    "at": 1796583637478
+    "at": 1796584474467
    },
    "yes24": {
     "label": "YES24",
@@ -45,7 +45,7 @@
     "candidates": 0,
     "verified": 0,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "store:cdloft": {
     "label": "시디로프트",
@@ -56,7 +56,7 @@
     "candidates": 0,
     "verified": 0,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "store:soriah": {
     "label": "소리아",
@@ -67,7 +67,7 @@
     "candidates": 1,
     "verified": 1,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "store:cd4love": {
     "label": "CD4LOVE",
@@ -78,7 +78,7 @@
     "candidates": 1,
     "verified": 1,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "store:mosaicseoul": {
     "label": "모자이크서울",
@@ -89,7 +89,7 @@
     "candidates": 3,
     "verified": 1,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    },
    "store:lpland": {
     "label": "엘피랜드",
@@ -100,250 +100,250 @@
     "candidates": 3,
     "verified": 0,
     "verifyFailed": 0,
-    "at": 1796581832675
+    "at": 1796584474467
    }
   },
   "coverage": {
    "al-abbey": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-gift": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-letter": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-sings": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-could": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-freud": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
-     "ok": true,
-     "at": 1796581832675
+     "ok": false,
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    },
    "al-never": {
     "joongna": {
      "ok": true,
-     "at": 1796583637478
+     "at": 1796584474467
     },
     "aladin": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "yes24": {
      "ok": false,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cdloft": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:soriah": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:cd4love": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:mosaicseoul": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     },
     "store:lpland": {
      "ok": true,
-     "at": 1796581832675
+     "at": 1796584474467
     }
    }
   },
-  "lastHourly": 1796581832675
+  "lastHourly": 1796584474467
  },
  "albums": [
   {
@@ -613,7 +613,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -672,7 +672,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -706,9 +706,9 @@
    ],
    "missCount": 0,
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock, productStatus=0",
@@ -733,7 +733,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -795,7 +795,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -856,7 +856,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -917,7 +917,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -978,7 +978,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1040,7 +1040,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1102,7 +1102,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1161,7 +1161,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1195,9 +1195,9 @@
    ],
    "missCount": 0,
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock, productStatus=0",
@@ -1220,7 +1220,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1254,9 +1254,9 @@
    ],
    "missCount": 0,
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock, productStatus=0",
@@ -1281,7 +1281,7 @@
    ],
    "auto": true,
    "firstSeen": 1795099415746,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1344,9 +1344,9 @@
    ],
    "missCount": 0,
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock, productStatus=0",
@@ -1370,7 +1370,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1419,9 +1419,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -1446,7 +1446,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1480,9 +1480,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=OutOfStock",
@@ -1509,7 +1509,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1558,9 +1558,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=OutOfStock",
@@ -1587,7 +1587,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1647,7 +1647,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1708,7 +1708,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1768,7 +1768,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1828,7 +1828,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1888,7 +1888,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1928,7 +1928,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -1988,7 +1988,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2028,7 +2028,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2068,7 +2068,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2117,9 +2117,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=OutOfStock",
@@ -2144,7 +2144,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2184,7 +2184,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2224,7 +2224,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2264,7 +2264,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2304,7 +2304,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2368,9 +2368,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -2395,7 +2395,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2459,9 +2459,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -2486,7 +2486,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2526,7 +2526,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2575,9 +2575,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406685386",
@@ -2601,7 +2601,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2643,7 +2643,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2685,7 +2685,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -2855,9 +2855,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=397881336",
@@ -2915,9 +2915,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405197399",
@@ -2975,9 +2975,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400589768",
@@ -3407,9 +3407,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401736776",
@@ -3482,9 +3482,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396765787",
@@ -3542,9 +3542,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=333310670",
@@ -4098,9 +4098,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -4214,9 +4214,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -4410,9 +4410,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -6052,9 +6052,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364215705",
@@ -6173,9 +6173,9 @@
     }
    ],
    "verify": {
-    "at": 1796554835693,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796554835693,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=339123048",
@@ -6408,9 +6408,9 @@
     }
    ],
    "verify": {
-    "at": 1796554835693,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796554835693,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388653535",
@@ -6468,9 +6468,9 @@
     }
    ],
    "verify": {
-    "at": 1796554835693,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796554835693,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=380475146",
@@ -6728,7 +6728,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -6792,9 +6792,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=OutOfStock",
@@ -6819,7 +6819,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -6853,9 +6853,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388210906",
@@ -6879,7 +6879,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -6943,9 +6943,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -6970,7 +6970,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7019,9 +7019,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -7050,7 +7050,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7084,9 +7084,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 productId=17",
@@ -7112,7 +7112,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7175,7 +7175,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7238,7 +7238,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7272,9 +7272,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 productId=65178",
@@ -7302,7 +7302,7 @@
    ],
    "auto": true,
    "firstSeen": 1795143914706,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7363,7 +7363,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795144500163,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7397,9 +7397,9 @@
     }
    ],
    "verify": {
-    "at": 1796581832675,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796581832675,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 productId=2963",
@@ -7426,7 +7426,7 @@
    ],
    "auto": true,
    "firstSeen": 1795144500163,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7490,7 +7490,7 @@
    ],
    "auto": true,
    "firstSeen": 1795144500163,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7551,7 +7551,7 @@
    "hints": [],
    "auto": true,
    "firstSeen": 1795195832834,
-   "checkedAt": 1796581832675,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7600,9 +7600,9 @@
     }
    ],
    "verify": {
-    "at": 1796583637478,
+    "at": 1796584474467,
     "ok": true,
-    "okAt": 1796583637478,
+    "okAt": 1796584474467,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -7629,7 +7629,7 @@
    ],
    "auto": true,
    "firstSeen": 1795248040868,
-   "checkedAt": 1796583637478,
+   "checkedAt": 1796584474467,
    "obs": [
     {
      "auth": "미확인",
@@ -7859,6 +7859,127 @@
      "ver": false
     }
    ]
+  },
+  {
+   "id": "aladin:new:7729893",
+   "sourceKey": "aladin",
+   "editionId": "ed-abbey",
+   "source": "알라딘",
+   "shop": "알라딘 (신품)",
+   "region": "온라인",
+   "delivery": "배송",
+   "kind": "신품",
+   "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=7729893",
+   "title": "[수입] 아트리움 앙상블 : 애비 로드",
+   "hints": [],
+   "auto": true,
+   "firstSeen": 1796584474467,
+   "checkedAt": 1796584474467,
+   "obs": [
+    {
+     "auth": "미확인",
+     "authNote": "",
+     "match": "미확인",
+     "disc": "미확인",
+     "case": "미확인",
+     "booklet": "미확인",
+     "memo": "검색 결과에서 발견 (원본 검증 전)",
+     "price": 19000,
+     "shipping": null,
+     "status": "미확인",
+     "at": 1796584474467,
+     "via": "자동",
+     "ver": false
+    },
+    {
+     "auth": "미확인",
+     "authNote": "",
+     "match": "미확인",
+     "disc": "미확인",
+     "case": "미확인",
+     "booklet": "미확인",
+     "memo": "",
+     "price": 19000,
+     "shipping": null,
+     "status": "품절",
+     "at": 1796584474468,
+     "via": "자동",
+     "ver": true
+    }
+   ],
+   "verify": {
+    "at": 1796584474467,
+    "ok": true,
+    "okAt": 1796584474467,
+    "error": null,
+    "evidence": [
+     "상품 페이지 JSON-LD availability=OutOfStock",
+     "판매가 19000원",
+     "배송료: 2만원 미만 — 배송료 금액이 페이지에 없어 총액 미확인",
+     "알라딘 직접 판매",
+     "Disc 1장"
+    ]
+   }
+  },
+  {
+   "id": "aladin:used:342373453",
+   "sourceKey": "aladin",
+   "editionId": "ed-abbey",
+   "source": "알라딘",
+   "shop": "알라딘 판매자 corollajewel",
+   "region": "온라인",
+   "delivery": "배송",
+   "kind": "중고",
+   "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=342373453",
+   "title": "[중고] [수입] 아트리움 앙상블 : 애비 로드",
+   "hints": [],
+   "auto": true,
+   "firstSeen": 1796584474467,
+   "checkedAt": 1796584474467,
+   "obs": [
+    {
+     "auth": "미확인",
+     "authNote": "",
+     "match": "미확인",
+     "disc": "미확인",
+     "case": "미확인",
+     "booklet": "미확인",
+     "memo": "검색 결과에서 발견 (원본 검증 전)",
+     "price": 20000,
+     "shipping": 3500,
+     "status": "미확인",
+     "at": 1796584474467,
+     "via": "자동",
+     "ver": false
+    },
+    {
+     "auth": "미확인",
+     "authNote": "",
+     "match": "미확인",
+     "disc": "S",
+     "case": "미확인",
+     "booklet": "미확인",
+     "memo": "",
+     "price": 20000,
+     "shipping": 3500,
+     "status": "판매중",
+     "at": 1796584474468,
+     "via": "자동",
+     "ver": true
+    }
+   ],
+   "verify": {
+    "at": 1796584474467,
+    "ok": true,
+    "okAt": 1796584474467,
+    "error": null,
+    "evidence": [
+     "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=342373453",
+     "바로구매·장바구니 버튼 있음",
+     "판매자 배송료: 택배 3,500원",
+     "상태 최상"
+    ]
+   }
   }
  ],
  "collection": [],
