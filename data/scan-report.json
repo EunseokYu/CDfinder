@@ -1,6 +1,6 @@
 {
- "at": 1796584474467,
- "hourly": true,
+ "at": 1796585430360,
+ "hourly": false,
  "sources": {
   "joongna": {
    "label": "중고나라",
@@ -9,7 +9,7 @@
    "searched": 13,
    "failed": 0,
    "candidates": 13,
-   "verified": 4,
+   "verified": 6,
    "verifyFailed": 0,
    "errors": []
   },
@@ -28,155 +28,101 @@
   "aladin": {
    "label": "알라딘",
    "tier": "hourly",
-   "state": "partial",
-   "searched": 4,
-   "failed": 9,
-   "candidates": 31,
-   "verified": 27,
-   "verifyFailed": 0,
-   "errors": [
-    "비틀즈 애비로드: The operation was aborted due to timeout",
-    "백예린 선물: The operation was aborted due to timeout",
-    "백예린 Every letter I sent you.: The operation was aborted due to timeout",
-    "Yerin Baek Every letter I sent you: The operation was aborted due to timeout"
-   ]
+   "state": "waiting",
+   "searched": 0,
+   "failed": 0,
+   "candidates": 0,
+   "verified": 15,
+   "verifyFailed": 9,
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "yes24": {
    "label": "YES24",
    "tier": "hourly",
-   "state": "failed",
+   "state": "waiting",
    "searched": 0,
-   "failed": 13,
+   "failed": 0,
    "candidates": 0,
    "verified": 0,
    "verifyFailed": 0,
-   "errors": [
-    "The Beatles Abbey Road: 검색·모바일 검색 요청이 모두 메인 페이지로 리다이렉트됨(해외 서버 차단으로 보임) — 상품 발견 불가",
-    "비틀즈 애비로드: 검색·모바일 검색 요청이 모두 메인 페이지로 리다이렉트됨(해외 서버 차단으로 보임) — 상품 발견 불가",
-    "백예린 선물: 검색·모바일 검색 요청이 모두 메인 페이지로 리다이렉트됨(해외 서버 차단으로 보임) — 상품 발견 불가",
-    "백예린 Every letter I sent you.: 검색·모바일 검색 요청이 모두 메인 페이지로 리다이렉트됨(해외 서버 차단으로 보임) — 상품 발견 불가"
-   ],
-   "reason": "The Beatles Abbey Road: 검색·모바일 검색 요청이 모두 메인 페이지로 리다이렉트됨(해외 서버 차단으로 보임) — 상품 발견 불가"
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "store:cdloft": {
    "label": "시디로프트",
    "tier": "hourly",
-   "state": "ok",
-   "searched": 20,
+   "state": "waiting",
+   "searched": 0,
    "failed": 0,
    "candidates": 0,
    "verified": 0,
    "verifyFailed": 0,
-   "errors": []
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "store:soriah": {
    "label": "소리아",
    "tier": "hourly",
-   "state": "ok",
-   "searched": 20,
+   "state": "waiting",
+   "searched": 0,
    "failed": 0,
-   "candidates": 1,
-   "verified": 1,
+   "candidates": 0,
+   "verified": 0,
    "verifyFailed": 0,
-   "errors": []
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "store:cd4love": {
    "label": "CD4LOVE",
    "tier": "hourly",
-   "state": "ok",
-   "searched": 20,
+   "state": "waiting",
+   "searched": 0,
    "failed": 0,
-   "candidates": 1,
-   "verified": 1,
+   "candidates": 0,
+   "verified": 0,
    "verifyFailed": 0,
-   "errors": []
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "store:mosaicseoul": {
    "label": "모자이크서울",
    "tier": "hourly",
-   "state": "ok",
-   "searched": 20,
+   "state": "waiting",
+   "searched": 0,
    "failed": 0,
-   "candidates": 3,
-   "verified": 1,
+   "candidates": 0,
+   "verified": 0,
    "verifyFailed": 0,
-   "errors": []
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   },
   "store:lpland": {
    "label": "엘피랜드",
    "tier": "hourly",
-   "state": "ok",
-   "searched": 20,
+   "state": "waiting",
+   "searched": 0,
    "failed": 0,
-   "candidates": 3,
+   "candidates": 0,
    "verified": 0,
    "verifyFailed": 0,
-   "errors": []
+   "errors": [],
+   "reason": "1시간 회차에만 조회"
   }
  },
- "requests": 181,
+ "requests": 43,
  "requestHosts": [
   "web.joongna.com",
-  "www.aladin.co.kr",
-  "www.yes24.com",
-  "cdloft.co.kr",
-  "soriah.co.kr",
-  "cd4love.co.kr",
-  "mosaicseoul.kr",
-  "lpland.co.kr"
+  "www.aladin.co.kr"
  ],
  "verified": {
-  "store:soriah:2963": {
-   "ok": true,
-   "status": "품절",
-   "price": 7000,
-   "shipping": 4000,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 productId=2963",
-    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
-    "배송 비용 4,000원",
-    "형식 근거: 1CD"
-   ]
-  },
-  "store:cd4love:17": {
-   "ok": true,
-   "status": "품절",
-   "price": 15600,
-   "shipping": 3000,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 productId=17",
-    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
-    "배송비 3,000원 (50,000원 이상 무료)",
-    "형식 근거: ﻿"
-   ]
-  },
   "aladin:used:406685386": {
-   "ok": true,
-   "status": "판매중",
-   "price": 13000,
-   "shipping": 3700,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406685386",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 80,000원 미만 택배 3,700원",
-    "상태 중"
-   ]
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   "aladin:used:342373453": {
-   "ok": true,
-   "status": "판매중",
-   "price": 20000,
-   "shipping": 3500,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=342373453",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 택배 3,500원",
-    "상태 최상"
-   ]
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   "joongna:225806254": {
    "ok": true,
@@ -188,6 +134,67 @@
     "상품 페이지 JSON-LD availability=InStock, productStatus=0",
     "배송 옵션 4000원 중 최저 적용",
     "카테고리 노트북/PC"
+   ]
+  },
+  "aladin:used:385941713": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
+  },
+  "aladin:used:378751276": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
+  },
+  "joongna:233981060": {
+   "ok": true,
+   "status": "판매중",
+   "price": 29000,
+   "shipping": 2500,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock, productStatus=0",
+    "배송 옵션 4000원/2500원 중 최저 적용",
+    "카테고리 노트북/PC"
+   ]
+  },
+  "joongna:199920503": {
+   "ok": true,
+   "status": "판매중",
+   "price": 30000,
+   "shipping": null,
+   "isCD": false,
+   "evidence": [
+    "상품 페이지 JSON-LD availability=InStock, productStatus=0",
+    "배송비 표기 없음",
+    "카테고리 노트북/PC"
+   ]
+  },
+  "aladin:used:394435385": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
+  },
+  "aladin:used:361040465": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
+  },
+  "aladin:used:349414397": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
+  },
+  "aladin:used:335124586": {
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  "aladin:used:364236686": {
+   "ok": true,
+   "status": "판매중",
+   "price": 42000,
+   "shipping": 3900,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364236686",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 65,000원 미만 택배 3,900원",
+    "상태 최상"
    ]
   },
   "aladin:used:397881336": {
@@ -204,17 +211,8 @@
    ]
   },
   "aladin:used:405197399": {
-   "ok": true,
-   "status": "판매중",
-   "price": 70000,
-   "shipping": 2800,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405197399",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 택배 2,800원",
-    "상태 최상"
-   ]
+   "ok": false,
+   "error": "HTTP 503"
   },
   "aladin:used:400589768": {
    "ok": true,
@@ -224,6 +222,32 @@
    "isCD": true,
    "evidence": [
     "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400589768",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:used:384936709": {
+   "ok": true,
+   "status": "판매완료",
+   "price": 80000,
+   "shipping": 0,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=384936709",
+    "구매 버튼 없음",
+    "판매자 배송료: 50,000원 미만 택배 3,500원",
+    "상태 최상"
+   ]
+  },
+  "aladin:used:396107455": {
+   "ok": true,
+   "status": "판매중",
+   "price": 80000,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396107455",
     "바로구매·장바구니 버튼 있음",
     "판매자 배송료: 택배 3,500원",
     "상태 최상"
@@ -305,19 +329,6 @@
     "카테고리 노트북/PC"
    ]
   },
-  "store:mosaicseoul:65178": {
-   "ok": true,
-   "status": "품절",
-   "price": 230600,
-   "shipping": null,
-   "isCD": false,
-   "evidence": [
-    "상품 페이지 productId=65178",
-    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
-    "배송비 표기 없음",
-    "형식 근거: Ref : W60301-100Cover : Very Good Plus (VG+) Media : Very Good Plus (VG+) Genre : Hip-Hop18 US PRESSING / LIMITED EDITION, REISSUE"
-   ]
-  },
   "joongna:223467210": {
    "ok": true,
    "status": "판매중",
@@ -330,57 +341,15 @@
     "카테고리 노트북/PC"
    ]
   },
-  "aladin:new:359439": {
+  "aladin:new:209013939": {
    "ok": true,
-   "status": "품절",
-   "price": 13600,
-   "shipping": null,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=OutOfStock",
-    "판매가 13600원",
-    "배송료: 2만원 미만 — 배송료 금액이 페이지에 없어 총액 미확인",
-    "알라딘 직접 판매",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:7729893": {
-   "ok": true,
-   "status": "품절",
-   "price": 19000,
-   "shipping": null,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=OutOfStock",
-    "판매가 19000원",
-    "배송료: 2만원 미만 — 배송료 금액이 페이지에 없어 총액 미확인",
-    "알라딘 직접 판매",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:33675374": {
-   "ok": true,
-   "status": "품절",
-   "price": 21700,
+   "status": "판매중",
+   "price": 29600,
    "shipping": 0,
    "isCD": true,
    "evidence": [
-    "상품 페이지 JSON-LD availability=OutOfStock",
-    "판매가 21700원",
-    "배송료: 배송료 무료",
-    "알라딘 직접 판매",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:3712323": {
-   "ok": true,
-   "status": "품절",
-   "price": 25000,
-   "shipping": 0,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=OutOfStock",
-    "판매가 25000원",
+    "상품 페이지 JSON-LD availability=InStock",
+    "판매가 29600원",
     "배송료: 배송료 무료",
     "알라딘 직접 판매",
     "Disc 1장"
@@ -412,89 +381,6 @@
     "배송료: 50,000원 미만 택배 3,000원",
     "판매 업체 imusic",
     "Disc 1장"
-   ]
-  },
-  "aladin:new:209013939": {
-   "ok": true,
-   "status": "판매중",
-   "price": 29600,
-   "shipping": 0,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=InStock",
-    "판매가 29600원",
-    "배송료: 배송료 무료",
-    "알라딘 직접 판매",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:319150512": {
-   "ok": true,
-   "status": "품절",
-   "price": 23400,
-   "shipping": 0,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=OutOfStock",
-    "판매가 23400원",
-    "배송료: 배송료 무료",
-    "알라딘 직접 판매",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:386321408": {
-   "ok": true,
-   "status": "판매중",
-   "price": 33400,
-   "shipping": 3000,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=InStock",
-    "판매가 33400원",
-    "배송료: 50,000원 미만 택배 3,000원",
-    "판매 업체 imusic",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:340529913": {
-   "ok": true,
-   "status": "판매중",
-   "price": 34500,
-   "shipping": 3000,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=InStock",
-    "판매가 34500원",
-    "배송료: 50,000원 미만 택배 3,000원",
-    "판매 업체 imusic",
-    "Disc 1장"
-   ]
-  },
-  "aladin:new:321432722": {
-   "ok": true,
-   "status": "판매중",
-   "price": 34500,
-   "shipping": 3000,
-   "isCD": true,
-   "evidence": [
-    "상품 페이지 JSON-LD availability=InStock",
-    "판매가 34500원",
-    "배송료: 50,000원 미만 택배 3,000원",
-    "판매 업체 imusic",
-    "Disc 1장"
-   ]
-  },
-  "aladin:used:388210906": {
-   "ok": true,
-   "status": "판매중",
-   "price": 32000,
-   "shipping": 3500,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388210906",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 택배 3,500원",
-    "상태 최상"
    ]
   },
   "aladin:new:711925": {
@@ -537,45 +423,6 @@
     "배송료: 배송료 무료",
     "알라딘 직접 판매",
     "Disc 1장"
-   ]
-  },
-  "aladin:used:388653535": {
-   "ok": true,
-   "status": "판매중",
-   "price": 26000,
-   "shipping": 3500,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388653535",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 택배 3,500원",
-    "상태 최상"
-   ]
-  },
-  "aladin:used:339123048": {
-   "ok": true,
-   "status": "판매중",
-   "price": 32000,
-   "shipping": 3500,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=339123048",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 90,000원 미만 택배 3,500원",
-    "상태 최상"
-   ]
-  },
-  "aladin:used:380475146": {
-   "ok": true,
-   "status": "판매중",
-   "price": 37500,
-   "shipping": 3500,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=380475146",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 68,000원 미만 택배 3,500원",
-    "상태 최상"
    ]
   }
  }
