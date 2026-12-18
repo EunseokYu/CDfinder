@@ -1,5 +1,5 @@
 {
- "at": 1797586071393,
+ "at": 1797586530942,
  "hourly": true,
  "sources": {
   "joongna": {
@@ -8,7 +8,7 @@
    "state": "ok",
    "searched": 13,
    "failed": 0,
-   "candidates": 15,
+   "candidates": 14,
    "verified": 5,
    "verifyFailed": 0,
    "errors": []
@@ -768,7 +768,7 @@
     "Disc 1장"
    ]
   },
-  "aladin:new:340529913": {
+  "aladin:new:321432722": {
    "ok": true,
    "status": "판매중",
    "price": 34500,
@@ -782,7 +782,7 @@
     "Disc 1장"
    ]
   },
-  "aladin:new:321432722": {
+  "aladin:new:340529913": {
    "ok": true,
    "status": "판매중",
    "price": 34500,
