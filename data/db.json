@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "meta": {
-  "lastScan": 1797786051482,
+  "lastScan": 1797787832966,
   "sources": {
    "bunjang": {
     "label": "번개장터",
@@ -12,7 +12,7 @@
     "candidates": 0,
     "verified": 0,
     "verifyFailed": 0,
-    "at": 1797786051482
+    "at": 1797787832966
    },
    "aladin": {
     "label": "알라딘",
@@ -34,7 +34,7 @@
     "candidates": 0,
     "verified": 0,
     "verifyFailed": 2,
-    "at": 1797786051482
+    "at": 1797787832966
    },
    "yes24": {
     "label": "YES24",
@@ -107,7 +107,7 @@
    "al-abbey": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -141,7 +141,7 @@
    "al-gift": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -175,7 +175,7 @@
    "al-letter": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -209,7 +209,7 @@
    "al-sings": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -243,7 +243,7 @@
    "al-could": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -277,7 +277,7 @@
    "al-freud": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -311,7 +311,7 @@
    "al-never": {
     "joongna": {
      "ok": false,
-     "at": 1797786051482
+     "at": 1797787832966
     },
     "aladin": {
      "ok": true,
@@ -1269,7 +1269,7 @@
    ],
    "missCount": 0,
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": false,
     "okAt": 1797571834653,
     "error": "HTTP 503",
@@ -1434,9 +1434,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -1636,9 +1636,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=385941713",
@@ -2424,9 +2424,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -2515,9 +2515,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -2631,9 +2631,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406685386",
@@ -2693,7 +2693,7 @@
    "delivery": "배송",
    "kind": "중고",
    "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=378751276",
-   "title": "[영국반CD] The Beatles – Abbey Road (2009 Digital Remaster Digipack)",
+   "title": "[중고] [영국반CD] The Beatles – Abbey Road (2009 Digital Remaster Digipack)",
    "hints": [
     "리마스터 표기"
    ],
@@ -2715,14 +2715,34 @@
      "at": 1795143914706,
      "via": "자동",
      "ver": false
+    },
+    {
+     "auth": "미확인",
+     "authNote": "",
+     "match": "미확인",
+     "disc": "S",
+     "case": "미확인",
+     "booklet": "미확인",
+     "memo": "",
+     "price": 25000,
+     "shipping": 3500,
+     "status": "판매중",
+     "at": 1797787832966,
+     "via": "자동",
+     "ver": true
     }
    ],
    "verify": {
-    "at": 1797571834653,
-    "ok": false,
-    "okAt": null,
-    "error": "HTTP 403",
-    "evidence": []
+    "at": 1797787832966,
+    "ok": true,
+    "okAt": 1797787832966,
+    "error": null,
+    "evidence": [
+     "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=378751276",
+     "바로구매·장바구니 버튼 있음",
+     "판매자 배송료: 택배 3,500원",
+     "상태 최상"
+    ]
    }
   },
   {
@@ -2911,9 +2931,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=397881336",
@@ -2971,9 +2991,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405197399",
@@ -3031,9 +3051,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400589768",
@@ -3498,9 +3518,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401736776",
@@ -3573,9 +3593,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396765787",
@@ -3633,9 +3653,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=333310670",
@@ -4189,9 +4209,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -4305,9 +4325,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -4501,9 +4521,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -6103,9 +6123,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402413353",
@@ -6178,9 +6198,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364215705",
@@ -6299,9 +6319,9 @@
     }
    ],
    "verify": {
-    "at": 1797775238741,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797775238741,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=339123048",
@@ -6534,9 +6554,9 @@
     }
    ],
    "verify": {
-    "at": 1797775238741,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797775238741,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388653535",
@@ -6594,9 +6614,9 @@
     }
    ],
    "verify": {
-    "at": 1797775238741,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797775238741,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=380475146",
@@ -6979,9 +6999,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388210906",
@@ -7069,9 +7089,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -7145,9 +7165,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -7726,9 +7746,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "상품 페이지 JSON-LD availability=InStock",
@@ -7848,9 +7868,9 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": true,
-    "okAt": 1797786051482,
+    "okAt": 1797787832966,
     "error": null,
     "evidence": [
      "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408680693",
@@ -8068,7 +8088,7 @@
     }
    ],
    "verify": {
-    "at": 1797786051482,
+    "at": 1797787832966,
     "ok": false,
     "okAt": 1797782439823,
     "error": "HTTP 503",
