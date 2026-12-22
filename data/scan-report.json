@@ -1,5 +1,5 @@
 {
- "at": 1797976484221,
+ "at": 1797976851143,
  "hourly": true,
  "sources": {
   "joongna": {
@@ -8,7 +8,7 @@
    "state": "ok",
    "searched": 13,
    "failed": 0,
-   "candidates": 14,
+   "candidates": 15,
    "verified": 5,
    "verifyFailed": 0,
    "errors": []
@@ -56,89 +56,60 @@
   "store:cdloft": {
    "label": "시디로프트",
    "tier": "hourly",
-   "state": "failed",
-   "searched": 0,
-   "failed": 20,
+   "state": "ok",
+   "searched": 20,
+   "failed": 0,
    "candidates": 0,
    "verified": 0,
    "verifyFailed": 0,
-   "errors": [
-    "Abbey Road: 검색 HTTP 403",
-    "The Beatles Abbey Road: 검색 HTTP 403",
-    "비틀즈 애비로드: 검색 HTTP 403",
-    "선물: 검색 HTTP 403"
-   ],
-   "reason": "Abbey Road: 검색 HTTP 403"
+   "errors": []
   },
   "store:soriah": {
    "label": "소리아",
    "tier": "hourly",
-   "state": "failed",
-   "searched": 0,
-   "failed": 20,
-   "candidates": 0,
-   "verified": 0,
+   "state": "ok",
+   "searched": 20,
+   "failed": 0,
+   "candidates": 1,
+   "verified": 1,
    "verifyFailed": 0,
-   "errors": [
-    "Abbey Road: 검색 HTTP 403",
-    "The Beatles Abbey Road: 검색 HTTP 403",
-    "비틀즈 애비로드: 검색 HTTP 403",
-    "선물: 검색 HTTP 403"
-   ],
-   "reason": "Abbey Road: 검색 HTTP 403"
+   "errors": []
   },
   "store:cd4love": {
    "label": "CD4LOVE",
    "tier": "hourly",
-   "state": "partial",
-   "searched": 8,
-   "failed": 12,
-   "candidates": 0,
-   "verified": 0,
+   "state": "ok",
+   "searched": 20,
+   "failed": 0,
+   "candidates": 1,
+   "verified": 1,
    "verifyFailed": 0,
-   "errors": [
-    "Abbey Road: 검색 HTTP 403",
-    "The Beatles Abbey Road: 검색 HTTP 403",
-    "Every letter I sent you.: 검색 HTTP 403",
-    "Every letter I sent you: 검색 HTTP 403"
-   ]
+   "errors": []
   },
   "store:mosaicseoul": {
    "label": "모자이크서울",
    "tier": "hourly",
-   "state": "failed",
-   "searched": 0,
-   "failed": 20,
-   "candidates": 0,
-   "verified": 0,
+   "state": "ok",
+   "searched": 20,
+   "failed": 0,
+   "candidates": 3,
+   "verified": 1,
    "verifyFailed": 0,
-   "errors": [
-    "Abbey Road: 검색 HTTP 403",
-    "The Beatles Abbey Road: 검색 HTTP 403",
-    "비틀즈 애비로드: 검색 HTTP 403",
-    "선물: 검색 HTTP 403"
-   ],
-   "reason": "Abbey Road: 검색 HTTP 403"
+   "errors": []
   },
   "store:lpland": {
    "label": "엘피랜드",
    "tier": "hourly",
-   "state": "failed",
-   "searched": 0,
-   "failed": 20,
-   "candidates": 0,
+   "state": "ok",
+   "searched": 20,
+   "failed": 0,
+   "candidates": 3,
    "verified": 0,
    "verifyFailed": 0,
-   "errors": [
-    "Abbey Road: 검색 HTTP 403",
-    "The Beatles Abbey Road: 검색 HTTP 403",
-    "비틀즈 애비로드: 검색 HTTP 403",
-    "선물: 검색 HTTP 403"
-   ],
-   "reason": "Abbey Road: 검색 HTTP 403"
+   "errors": []
   }
  },
- "requests": 223,
+ "requests": 226,
  "requestHosts": [
   "web.joongna.com",
   "www.aladin.co.kr",
@@ -150,6 +121,32 @@
   "lpland.co.kr"
  ],
  "verified": {
+  "store:soriah:2963": {
+   "ok": true,
+   "status": "품절",
+   "price": 7000,
+   "shipping": 4000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 productId=2963",
+    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
+    "배송 비용 4,000원",
+    "형식 근거: 1CD"
+   ]
+  },
+  "store:cd4love:17": {
+   "ok": true,
+   "status": "품절",
+   "price": 15600,
+   "shipping": 3000,
+   "isCD": true,
+   "evidence": [
+    "상품 페이지 productId=17",
+    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
+    "배송비 3,000원 (50,000원 이상 무료)",
+    "형식 근거: ﻿"
+   ]
+  },
   "aladin:used:406685386": {
    "ok": true,
    "status": "판매중",
@@ -313,6 +310,19 @@
     "상품 페이지 JSON-LD availability=InStock, productStatus=0",
     "배송 옵션 5000원 중 최저 적용",
     "카테고리 노트북/PC"
+   ]
+  },
+  "store:mosaicseoul:65178": {
+   "ok": true,
+   "status": "품절",
+   "price": 230600,
+   "shipping": null,
+   "isCD": false,
+   "evidence": [
+    "상품 페이지 productId=65178",
+    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
+    "배송비 표기 없음",
+    "형식 근거: Ref : W60301-100Cover : Very Good Plus (VG+) Media : Very Good Plus (VG+) Genre : Hip-Hop18 US PRESSING / LIMITED EDITION, REISSUE"
    ]
   },
   "joongna:223467210": {
@@ -758,7 +768,7 @@
     "Disc 1장"
    ]
   },
-  "aladin:new:340529913": {
+  "aladin:new:321432722": {
    "ok": true,
    "status": "판매중",
    "price": 34500,
@@ -772,7 +782,7 @@
     "Disc 1장"
    ]
   },
-  "aladin:new:321432722": {
+  "aladin:new:340529913": {
    "ok": true,
    "status": "판매중",
    "price": 34500,
