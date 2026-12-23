@@ -1,5 +1,5 @@
 {
- "at": 1798045259798,
+ "at": 1798045981049,
  "hourly": true,
  "sources": {
   "joongna": {
@@ -93,8 +93,8 @@
    "searched": 20,
    "failed": 0,
    "candidates": 3,
-   "verified": 0,
-   "verifyFailed": 1,
+   "verified": 1,
+   "verifyFailed": 0,
    "errors": []
   },
   "store:lpland": {
@@ -313,8 +313,17 @@
    ]
   },
   "store:mosaicseoul:65178": {
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "status": "품절",
+   "price": 230600,
+   "shipping": null,
+   "isCD": false,
+   "evidence": [
+    "상품 페이지 productId=65178",
+    "품절 아이콘=T, 재고=0, 구매 버튼 있음",
+    "배송비 표기 없음",
+    "형식 근거: Ref : W60301-100Cover : Very Good Plus (VG+) Media : Very Good Plus (VG+) Genre : Hip-Hop18 US PRESSING / LIMITED EDITION, REISSUE"
+   ]
   },
   "joongna:223467210": {
    "ok": true,
