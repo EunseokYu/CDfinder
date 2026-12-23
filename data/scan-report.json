@@ -1,5 +1,5 @@
 {
- "at": 1798066893860,
+ "at": 1798068636451,
  "hourly": false,
  "sources": {
   "joongna": {
@@ -117,19 +117,6 @@
  ],
  "verified": {
   "aladin:used:406685386": {
-   "ok": true,
-   "status": "판매중",
-   "price": 13000,
-   "shipping": 3700,
-   "isCD": true,
-   "evidence": [
-    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406685386",
-    "바로구매·장바구니 버튼 있음",
-    "판매자 배송료: 80,000원 미만 택배 3,700원",
-    "상태 중"
-   ]
-  },
-  "aladin:used:342373453": {
    "ok": false,
    "error": "The operation was aborted due to timeout"
   },
@@ -156,6 +143,19 @@
     "바로구매·장바구니 버튼 있음",
     "판매자 배송료: 60,000원 미만 택배 3,500원",
     "상태 상"
+   ]
+  },
+  "aladin:used:378751276": {
+   "ok": true,
+   "status": "판매중",
+   "price": 25000,
+   "shipping": 3500,
+   "isCD": true,
+   "evidence": [
+    "개별 중고 상품 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=378751276",
+    "바로구매·장바구니 버튼 있음",
+    "판매자 배송료: 택배 3,500원",
+    "상태 최상"
    ]
   },
   "aladin:used:397881336": {
