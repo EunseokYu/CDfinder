@@ -1,5 +1,5 @@
 {
- "at": 1798482637493,
+ "at": 1798484149709,
  "hourly": true,
  "sources": {
   "joongna": {
@@ -8,7 +8,7 @@
    "state": "ok",
    "searched": 13,
    "failed": 0,
-   "candidates": 16,
+   "candidates": 15,
    "verified": 6,
    "verifyFailed": 0,
    "errors": []
